@@ -1,0 +1,144 @@
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(72, 22, 119);
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(72, 22, 119);
+}
+
+
+#header{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    align-items: center;
+    padding: 20px 0;
+}
+
+
+.img-header {
+    justify-items: left;
+    padding-left: 90px;
+}
+
+.text-header {
+    justify-self: end;
+    text-align: right;
+    padding-right: 50px; 
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    padding-top: 30px;
+    padding-right: 10px;
+    padding-left: 2px;
+    gap: 12px;
+}
+
+.footer{
+    margin-top: 0;
+    border-radius: 10px;
+    background-color: bisque;
+    border: 2px solid rgb(221, 149, 62);
+    padding-top: 50px;
+    padding-left: 30px;
+    padding-right: 5px;
+    padding-bottom: 80px;
+}
+
+.footer h2{
+    text-align: center;
+}
+
+#Go{
+    background-color: rgb(231, 79, 79);
+    border: 2px solid rgb(168, 31, 31);
+    text-align: right;
+    border-radius: 10px;
+    padding-right: 30px;
+    padding-bottom: 50px;
+}
+
+#img-GO{
+    width: 100px;
+}
+
+#Java{
+    background-color: rgb(204, 253, 176);
+    border: 2px solid rgb(50, 110, 15);
+    text-align: center;
+    border-radius: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+}
+
+#img-Java{
+    padding-top: 20px;
+    width: 80px;
+}
+
+#C{
+    background-color: rgb(161, 161, 115);
+    border: 2px solid rgb(83, 83, 22);
+    border-radius: 10px;
+    padding-left: 20px;
+}   
+
+#C h2{
+    color: black;
+}
+
+#C p {
+    color: black;
+}
+
+#img-Cplus{
+    width: 100px;
+    padding-top: 20px;
+}
+
+#JavaScript{
+    background-color: rgb(164, 233, 210);
+    border: 2px solid black;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+#img-JavaScript{
+    padding-bottom: 60px;
+    width: 100px;
+}
+
+
+
+#Swift{
+    background-color: rgb(236, 185, 89);
+    border: 2px solid black;
+    text-align: center;
+    border-radius: 10px;
+    padding-left: 20px;
+}
+
+#img-Swift{
+    width: 100px;
+    padding-top: 20px;
+}
+
+#TypeScript{
+    background-color: rgb(163, 100, 221);
+    border: 2px solid black;
+    text-align: right;
+    border-radius: 10px;
+    padding-right: 30px;
+}
+
+#img-TypeScript{
+    width: 100px;
+    padding-top: 20px;
+}
+
+
+
